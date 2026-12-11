@@ -8,6 +8,8 @@ export default function Visualizacao({ title, pacotes, removerPacote }) {
   // Estado local para o campo de busca (Opcional 05)
   const [busca, setBusca] = useState('');
 
+  console.log('3. [Visualizacao] Recebeu os pacotes via props. Total:', pacotes.length);
+
   // Filtra os pacotes pelo destino enquanto o usuário digita
   const pacotesFiltrados = pacotes.filter((pacote) =>
     pacote.destino.toLowerCase().includes(busca.toLowerCase())

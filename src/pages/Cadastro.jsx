@@ -35,6 +35,7 @@ export default function Cadastro({ adicionarPacote }) {
       dataSaida,
     };
 
+    console.log('1. [Cadastro] Enviando novo pacote pela prop adicionarPacote:', novoPacote);
     adicionarPacote(novoPacote);
     navigate('/pacotes');
   }

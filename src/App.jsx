@@ -51,6 +51,7 @@ export default function App() {
 
   // Função passada via props para o Cadastro adicionar um novo registro de forma imutável
   function adicionarPacote(novoPacote) {
+    console.log('2. [App] Recebeu o pacote e atualizou o estado (useState):', novoPacote);
     setPacotes((anterior) => [...anterior, novoPacote]);
   }
 
